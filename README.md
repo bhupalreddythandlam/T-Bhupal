@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A2A,50:0E8F7A,100:47C9A2&height=220&section=header&text=T%20Bhupal&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DATA%20ENGINEERING%20%7C%20AZURE%20%7C%20DATABRICKS&descSize=17&descAlignY=58" width="100%" alt="T Bhupal — Data Engineering, Azure and Databricks" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F33,50:163A56,100:256C78&height=220&section=header&text=THANDLAM%20BHUPAL%20REDDY&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DATA%20ENGINEERING%20%7C%20AZURE%20%7C%20DATABRICKS&descSize=17&descAlignY=58" width="100%" alt="Thandlam Bhupal Reddy — Data Engineering, Azure and Databricks" />
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1600&color=0E8F7A&center=true&vCenter=true&width=760&height=42&lines=Building+reliable+data+pipelines;Turning+operational+data+into+analytics-ready+models;B.Tech+Artificial+Intelligence+%26+Machine+Learning" alt="Animated summary of my work and studies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1600&color=256C78&center=true&vCenter=true&width=760&height=42&lines=Building+reliable+data+pipelines;Turning+operational+data+into+analytics-ready+models;B.Tech+Artificial+Intelligence+%26+Machine+Learning" alt="Animated summary of my work and studies" />
 </a>
 
 <br />
 
-<a href="mailto:thandlambhupalreddy@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0E8F7A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email T Bhupal" /></a>
+<a href="mailto:thandlambhupalreddy@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-256C78?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Thandlam Bhupal Reddy" /></a>
 <a href="https://www.linkedin.com/in/bhupalreddythandlam"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 <a href="https://github.com/bhupalreddythandlam"><img src="https://img.shields.io/badge/GITHUB-PROFILE-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
@@ -27,7 +27,7 @@
 
 ## Profile
 
-I'm **T Bhupal**, an Artificial Intelligence and Machine Learning undergraduate at Saveetha School of Engineering, focused on data engineering. I build and study data warehouses, ETL pipelines, and cloud-based lakehouse workflows, with an emphasis on dependable data quality and clear analytical models.
+I'm **Thandlam Bhupal Reddy**, an Artificial Intelligence and Machine Learning undergraduate at Saveetha School of Engineering, focused on data engineering. I build and study data warehouses, ETL pipelines, and cloud-based lakehouse workflows, with an emphasis on dependable data quality and clear analytical models.
 
 <table>
   <tr>
@@ -212,7 +212,7 @@ I'm happy to connect about data engineering, cloud platforms, and analytics.
 
 <br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:47C9A2,100:102A2A&height=110&section=footer&animation=fadeIn" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:256C78,50:163A56,100:0B1F33&height=110&section=footer&animation=fadeIn" width="100%" alt="" />
 
 <sub>Thanks for stopping by. If you find a project useful, consider giving it a star.</sub>
 
