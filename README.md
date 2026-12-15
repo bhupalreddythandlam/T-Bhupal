@@ -64,45 +64,42 @@ I'm **T Bhupal**, an Artificial Intelligence and Machine Learning undergraduate 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
-**Cloud & data platforms**  
-<img src="https://img.shields.io/badge/Azure_Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Azure Databricks" />
-<img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Data Factory" />
-<img src="https://img.shields.io/badge/Azure_Synapse-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Synapse" />
-<img src="https://img.shields.io/badge/ADLS_Gen2-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Data Lake Storage Gen2" />
-
+    <td valign="top">
+      <strong>Cloud &amp; Data Platforms</strong>
+      <ul>
+        <li>Azure Databricks</li>
+        <li>Azure Data Factory</li>
+        <li>Azure Synapse</li>
+        <li>ADLS Gen2</li>
+      </ul>
     </td>
-    <td width="50%" valign="top">
-
-**Data engineering**  
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
-<img src="https://img.shields.io/badge/Spark_SQL-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark SQL" />
-<img src="https://img.shields.io/badge/Medallion_Architecture-0E8F7A?style=flat-square&logo=databricks&logoColor=white" alt="Medallion Architecture" />
-<img src="https://img.shields.io/badge/Star_Schema-0E8F7A?style=flat-square" alt="Star Schema" />
-
+    <td valign="top">
+      <strong>Data Engineering</strong>
+      <ul>
+        <li>PySpark</li>
+        <li>Spark SQL</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-
-**Languages & databases**  
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL_/_T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL and T-SQL" />
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-
+    <td valign="top">
+      <strong>Languages &amp; Databases</strong>
+      <ul>
+        <li>Python</li>
+        <li>SQL / T-SQL</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>SQL Server</li>
+        <li>MySQL</li>
+      </ul>
     </td>
-    <td width="50%" valign="top">
-
-**Tools & practices**  
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-
-Currently deepening my knowledge of Apache Spark, distributed computing, and Azure cloud infrastructure.
-
+    <td valign="top">
+      <strong>Tools &amp; Practices</strong>
+      <ul>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>Apache Spark</li>
+      </ul>
     </td>
   </tr>
 </table>
